@@ -1,0 +1,7 @@
+- [x] Updating build.gradle.kts with Navigation dependencies
+- [x] Updating Data Layer (SpoilerRepository)
+- [x] Updating Service Layer (SpoilerAccessibilityService)
+- [x] Implementing Neon Theme and Onboarding
+- [x] Implementing Main Navigation and Dashboard
+- [x] Implementing Add Guard and Live Feed Screens
+- [x] Verification and Build
